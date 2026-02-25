@@ -2,10 +2,10 @@
 # Difficulty Configs
 (Click to open wiki page)
 
-### [Easy Config](url)
+### [Easy Config](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Easy-Config)
 
-### [Medium Config](url)
+### [Medium Config](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Medium-Config)
 
-### [Hard Config](url)
+### [Hard Config](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Hard-Config)
 
 
