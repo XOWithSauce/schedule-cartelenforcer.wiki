@@ -20,8 +20,7 @@ The End Game Quest can be started by speaking to Manny (the Warehouse Fixer). Th
 - Upon paying the $5000 Bribe to Manny, you get a custom active quest:
     - First you must intercept cartel dead drops twice
     - OR you must stop a Cartel Gathering once
-    - After completing the first step you must wait for Manny to arrange a meeting and send a text.
-    - After player attends the meeting and finishes the dialogue they get the final quest step
+    - After completing the first step you must wait for Manny to send a text and mark the Cartel Brute location on your map.
     - Kill the Cartel Brute
         - If you run more than 70 units away from the Brute the Quest will fail
         - If the Brute runs more than 70 units away from its spawn position the Quest will fail
@@ -125,6 +124,8 @@ After player attends the meeting with Thomas and chooses Truce or loads into a s
 *
 ---
 
+<img src="https://i.imgur.com/YMsDina.png">
+
 ### Allied Supplies
 
 When the Cartel is Truced an Allied Supplies Quest will periodically appear! Grab the Cartel supplies before they disappear.
@@ -137,21 +138,43 @@ When the Cartel is Truced an Allied Supplies Quest will periodically appear! Gra
 - Find the supply location and grab the supplies to complete the quest
 - Remember: Dont mess with the Allied Guard!!!
 
-**Supply loot table:**
-- Blue Barrels:
-    - Acid
-    - Phosphorus
-    - Gasoline
+**Blue Barrels Loot**
+| Item ID | Quantity | Chance per Barrel |
+| :--- | :---: | :---: |
+| `acid` | 1 | 16.67% |
+| `phosphorus` | 1 | 16.67% |
+| `gasoline` | 1 | 16.67% |
+| `fertilizer` | 1 | 16.67% |
+| `pgr` | 1 | 16.67% |
+| `speedgrow` | 1 | 16.67% |
 
-- White Van:
-    - Full spectrum grow lights
-    - Drying racks
-    - Air pots
+**White Van Loot, by item slot rewarded**
+| Pool | Pool Chance | Item ID | Quantity | Individual Item Chance |
+| :--- | :---: | :--- | :---: | :---: |
+| **Common** | **65%** | `fertilizer` | 4–7 | 13.00% |
+| | | `longlifesoil` | 4–7 | 13.00% |
+| | | `extralonglifesoil` | 4–7 | 13.00% |
+| | | `airpot` | 4–7 | 13.00% |
+| | | `moisturepreservingpot` | 4–7 | 13.00% |
+| **Rare** | **30%** | `fullspectrumgrowlight` | 2–4 | 6.00% |
+| | | `ledgrowlight` | 2–4 | 6.00% |
+| | | `dryingrack` | 2–4 | 6.00% |
+| | | `airpot` | 2–4 | 6.00% |
+| | | `moisturepreservingpot` | 2–4 | 6.00% |
+| **Legendary** | **5%** | `bigsprinkler` | 1 | 0.71% |
+| | | `brickpress` | 1 | 0.71% |
+| | | `mixingstationmk2` | 1 | 0.71% |
+| | | `cauldron` | 1 | 0.71% |
+| | | `laboven` | 1 | 0.71% |
+| | | `chemistrystation` | 1 | 0.71% |
+| | | `acunit` | 1 | 0.71% |
 
 
 ---
 *
 ---
+
+<img src="https://i.imgur.com/1hVU5ts.png">
 
 ### True Brothers
 
