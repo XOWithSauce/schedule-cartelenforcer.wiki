@@ -1,9 +1,6 @@
----
-**Pages**
 
-- [Home](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki)
-- [Quests](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Mod-Quests)
-
+- ### [Home](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki)
+- ### [Quests](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Mod-Quests)
 ---
 
 **You might also like:**
