@@ -1,4 +1,7 @@
 # Hostile Quests
+
+The Hostile quests scale in difficulty based on the total cartel influence across all regions. Higher total influence will result in enemies having more HP and being overall more lethal and harder to kill. XP Rewards are also scaled based on the total cartel influence to compensate for difficulty.
+
 ---
 *
 ---
