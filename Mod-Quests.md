@@ -141,12 +141,13 @@ When the Cartel is Truced an Allied Supplies Quest will periodically appear! Gra
 **Blue Barrels Loot**
 | Item ID | Quantity | Chance per Barrel |
 | :--- | :---: | :---: |
-| `acid` | 1 | 16.67% |
-| `phosphorus` | 1 | 16.67% |
-| `gasoline` | 1 | 16.67% |
-| `fertilizer` | 1 | 16.67% |
-| `pgr` | 1 | 16.67% |
-| `speedgrow` | 1 | 16.67% |
+| `acid` | 1 | 14.28% |
+| `phosphorus` | 1 | 14.28% |
+| `gasoline` | 1 | 14.28% |
+| `fertilizer` | 1 | 14.28% |
+| `pgr` | 1 | 14.28% |
+| `speedgrow` | 1 | 14.28% |
+| `motoroil` | 1 | 14.28% |
 
 **White Van Loot, by item slot rewarded**
 | Pool | Pool Chance | Item ID | Quantity | Individual Item Chance |
@@ -191,7 +192,36 @@ Help the cartel transport cocaine at the northern waterfront and fight off the p
     2. Player must have atleast 4 customers unlocked from Suburbia region
 
 - **Rewards:**
-  - $30 000 in bank wire from Thomas
-  - Unlock feature to launder cash through the Cartel (NOT IMPLEMENTED YET)
+  - **FIRST TIME COMPLETION::**
+    - $30 000 in bank wire from Thomas
+    - Unlock feature to launder cash through the Cartel (**New Text Message Option**)
+  - **REPLAY QUEST:**
+    - Increase relationship of all Hired Cartel Dealers by 2 (starts at 0 -> 5) (better relationship = they take lower cut from deals)
+
+---
+*
+---
+
+<img src="https://i.imgur.com/DHDqLaj.png">
+
+### Cartel Logistics
+
+Run the Hyland Point logistics for Cartel.
+
+> Completion XP: 500
+
+- On Saturdays and Mondays between 09:00 and 15:00, Hired Cartel Dealers have a ~30% chance of sending a message
+- When the quest is accepted with the message response the quest activates:
+  1. Go to the Manor and load boxes on a flatbed
+  2. Drive the flatbed to Northern Waterfront and unload the boxes
+  3. Drive the flatbed back to Manor and exit vehicle
+
+- **Quest Prerequirements:**
+    1. Cartel must be Truced
+    2. Player must have hired atleast two cartel dealers
+
+- **Rewards:**
+  - Increase relationship of all Hired Cartel Dealers by 1 (starts at 0 -> 5) (better relationship = they take lower cut from deals)
+  - Reduce Influence in the Last Unlocked Region by 500 (0-1000) (except for Uptown)
 
 ---
