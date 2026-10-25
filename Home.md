@@ -1,6 +1,11 @@
+(Click to open wiki page)
+# Mod Quests
+
+### [**Cartel Hostile Quests**](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Mod-Quests#hostile-quests)
+
+### [**Cartel Truced Quests**](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Mod-Quests#truced-quests)
 
 # Difficulty Configs
-(Click to open wiki page)
 
 ### [Easy Config](https://github.com/XOWithSauce/schedule-cartelenforcer/wiki/Easy-Config)
 
